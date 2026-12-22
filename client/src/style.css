@@ -1,0 +1,236 @@
+/* Custom styles on top of Bootstrap 5 */
+
+:root {
+  --bs-body-bg: #f3f6fc;
+  --bs-body-color: #0f1b3d;
+  --bs-primary: #1d4ed8;
+  --bs-primary-rgb: 29, 78, 216;
+  --bs-link-color: #1d4ed8;
+  --bs-link-color-rgb: 29, 78, 216;
+  --bs-link-hover-color: #1e3a8a;
+  --bs-border-color: #e1e7f3;
+  --bs-font-sans-serif: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+.btn-primary {
+  --bs-btn-bg: #1d4ed8;
+  --bs-btn-border-color: #1d4ed8;
+  --bs-btn-hover-bg: #1e40af;
+  --bs-btn-hover-border-color: #1e40af;
+  --bs-btn-active-bg: #1e3a8a;
+  --bs-btn-active-border-color: #1e3a8a;
+  --bs-btn-disabled-bg: #1d4ed8;
+  --bs-btn-disabled-border-color: #1d4ed8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.2);
+}
+
+.card {
+  border-radius: 1.25rem;
+}
+
+/* ---- Sidebar and main layout ---- */
+.sidebar {
+  width: 260px;
+  flex: none;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.main-area {
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex: none;
+}
+
+.sidebar .nav-link {
+  color: #5d6b8a;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sidebar .nav-link:hover {
+  background: #eef4ff;
+  color: #1d4ed8;
+}
+
+.sidebar .nav-link.active {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.search-box {
+  max-width: 460px;
+}
+
+/* Mobile slide-in sidebar */
+@media (max-width: 991.98px) {
+  .sidebar {
+    position: fixed;
+    z-index: 1045;
+    inset: 0 auto 0 0;
+    transform: translateX(-105%);
+    transition: transform 0.2s;
+    box-shadow: 0 0 40px rgba(15, 27, 61, 0.25);
+  }
+
+  .sidebar.open {
+    transform: none;
+  }
+}
+
+/* ---- Login and Register pages ---- */
+.auth-bg {
+  min-height: 100vh;
+  background:
+    radial-gradient(1000px 500px at 80% -10%, #bfd6ff, transparent 60%),
+    radial-gradient(800px 500px at -10% 110%, #c7d7fe, transparent 55%),
+    var(--bs-body-bg);
+}
+
+.login-card {
+  width: min(400px, 100%);
+}
+
+.register-card {
+  width: min(440px, 100%);
+}
+
+/* ---- Dashboard page ---- */
+.stat-card {
+  min-height: 170px;
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.16);
+}
+
+.stat-card:hover {
+  color: #fff;
+}
+
+.stat-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
+.stat-total {
+  background: linear-gradient(135deg, #1e3a8a, #2f6fe0);
+}
+
+.stat-pending {
+  background: linear-gradient(135deg, #0ea5e9, #4cc3f7);
+}
+
+.stat-progress {
+  background: linear-gradient(135deg, #4338ca, #6d7bf5);
+}
+
+.stat-done {
+  background: linear-gradient(135deg, #0e7490, #22b5d6);
+}
+
+.trend-chart {
+  height: auto;
+  margin-top: 10px;
+}
+
+.trend-grid {
+  stroke: #e1e7f3;
+  stroke-width: 1;
+}
+
+.trend-label {
+  fill: #5d6b8a;
+  font-size: 12px;
+}
+
+.trend-line {
+  fill: none;
+  stroke: #2563eb;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trend-dot {
+  fill: #2563eb;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.bar-done {
+  background-color: #0e7490;
+}
+
+.bar-progress {
+  background-color: #6d7bf5;
+}
+
+.bar-pending {
+  background-color: #4cc3f7;
+}
+
+/* ---- Tasks table page ---- */
+.tasks-page table {
+  min-width: 760px;
+}
+
+.tasks-page .form-select-sm {
+  min-width: 130px;
+}
+
+/* ---- New / Edit / Detail task pages ---- */
+.task-form-page,
+.task-detail-page {
+  max-width: 760px;
+}
+
+.task-description {
+  white-space: pre-wrap;
+}
+
+.task-detail-page .form-select {
+  min-width: 200px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
