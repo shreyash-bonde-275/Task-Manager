@@ -2,6 +2,10 @@
 
 A full-stack student productivity web application for tracking assignments, exams, projects, and deadlines with an analytics dashboard, task filtering, and JWT authentication.
 
+## Live Website Preview
+
+https://task-manager-mx2dgdxk2-shreyash-bonde-275s-projects.vercel.app/
+
 ## Tech Stack
 
 - **Frontend**: Vite, Vanilla JavaScript (ES Modules), Bootstrap 5, Bootstrap Icons
